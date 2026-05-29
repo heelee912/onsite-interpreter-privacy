@@ -12,7 +12,7 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p><strong>Effective date:</strong> 2026-05-27</p>
+  <p><strong>Effective date:</strong> 2026-05-29</p>
   <p>This policy is for <strong>OnSite Interpreter</strong>.</p>
 
   <h2>Overview</h2>
@@ -34,20 +34,25 @@
   <h3>Usage estimates</h3>
   <p>The app can display estimated daily usage and cost information on device. These estimates are local app counters and may not exactly match the user's OpenAI billing dashboard.</p>
 
+  <h3>Advertising</h3>
+  <p>Ad-supported versions of the app use Google AdMob to show ads. The Google Mobile Ads SDK may collect and share data such as advertising identifiers, device identifiers, IP address, app interactions, and diagnostic information for advertising, analytics, and fraud prevention.</p>
+  <p>If ads cannot be loaded because of network, VPN, private DNS, or ad-blocking settings, the app may show a notice that advertising is unavailable. The app does not bypass user network controls.</p>
+
   <h2>Permissions</h2>
   <p>The app requests the following Android permissions:</p>
   <ul>
     <li>Microphone access, to capture speech for interpretation.</li>
     <li>Internet access, to connect to the OpenAI API.</li>
     <li>Network state access, to detect connectivity.</li>
+    <li>Advertising ID access in ad-supported versions, to support Google AdMob advertising.</li>
     <li>Bluetooth audio permissions, to route sound to available audio devices.</li>
     <li>Audio settings permission, to control speaker and earphone output behavior.</li>
   </ul>
   <p>Bluetooth scanning is used for audio route detection, not for location tracking.</p>
 
   <h2>Sharing</h2>
-  <p>The app shares microphone audio with OpenAI when interpretation is active. The app does not sell personal information and does not share user data with a developer-operated advertising or analytics server in the current build.</p>
-  <p>If advertising SDKs are added in a future version, this policy must be updated before release.</p>
+  <p>The app shares microphone audio with OpenAI when interpretation is active. Ad-supported versions also share advertising-related data with Google AdMob as described above.</p>
+  <p>The app does not sell personal information and does not share user data with a developer-operated advertising or analytics server.</p>
 
   <h2>Data Security</h2>
   <p>Network communication with OpenAI uses secure transport. The API key is stored locally using Android system security features. Users should protect their device lock screen and revoke their OpenAI API key if they believe it has been exposed.</p>
